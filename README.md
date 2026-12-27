@@ -19,38 +19,34 @@ Each question has its own folder and includes a test program which shows the req
 
 ## How to Compile and Run
 
-Each question is independent and can and should be compiled and run from its own folder inside `src`.
+Each question is independent and can be compiled and run separately from the project root directory.
 
 ### Question 1 – Encapsulation
 
 ```powershell
-cd src/q1-encapsulation
-javac *.java
-java WalletTest
+javac src/q1-encapsulation/*.java
+java -cp src/q1-encapsulation WalletTest
 ```
 
 ### Question 2 – Inheritance
 
 ```powershell
-cd ../q2-inheritance
-javac *.java
-java VehicleTest
+javac src/q2-inheritance/*.java
+java -cp src/q2-inheritance VehicleTest
 ```
 
 ### Question 3 – Polymorphism
 
 ```powershell
-cd ../q3-polymorphism
-javac *.java
-java PayrollTest
+javac src/q3-polymorphism/*.java
+java -cp src/q3-polymorphism PayrollTest
 ```
 
 ### Question 4 – Abstraction
 
 ```powershell
-cd ../q4-abstraction
-javac *.java
-java NotificationTest
+javac src/q4-abstraction/*.java
+java -cp src/q4-abstraction NotificationTest
 ```
 
 ## Question 1 – Encapsulation
