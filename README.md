@@ -17,6 +17,25 @@ This project demonstrates the four fundamental principles of Object-Oriented Pro
 
 Each question has its own folder and includes a test program which shows the required functionality to be demonstrated.
 
+## Project Structure
+
+```text
+dcit201-assignment1-java-22479745/
+│
+├── .gitignore
+├── .gitattributes
+├── README.md
+│
+└── src/
+    ├── Main.java
+    ├── q1-encapsulation/
+    ├── q2-inheritance/
+    ├── q3-polymorphism/
+    └── q4-abstraction/
+```
+
+Each question folder contains the Java source files and its corresponding test class.
+
 ## How to Compile and Run
 
 Each question is independent and can be compiled and run separately from the project root directory.
