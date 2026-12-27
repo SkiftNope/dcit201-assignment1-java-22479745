@@ -4,6 +4,7 @@
 **Student ID:** 22479745  
 **Course:** DCIT 201 – Programming I  
 **Academic Year:** 2026/2027
+**GitHub Repository:** https://github.com/SkiftNope/dcit201-assignment1-java-22479745 
 
 ## Project Overview
 
