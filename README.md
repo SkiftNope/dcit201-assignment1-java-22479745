@@ -218,3 +218,9 @@ This ensures that objects are created using specific notification types such as 
 `Schedulable` is an interface because scheduling is a capability that only certain notification types need to support. SMS and email notifications implement it, while push notifications do not.
 
 Using an interface allows classes to implement optional behaviours without forcing every notification type to support scheduling.
+
+## AI Tool Usage
+
+ChatGPT was used as an AI assistance tool during this assignment. It helped generate some portions of the Java source code, explain Object-Oriented Programming concepts, troubleshoot errors and organise the README documentation.
+
+I reviewed the code, compiled and ran the programs, and used the outputs to check the functionality of the different implementations. The tool was also used to support my understanding of the Java concepts demonstrated in the assignment.
